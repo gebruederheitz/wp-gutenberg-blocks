@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "515432704c3d8610dbd04f6be88c6649",
+    "content-hash": "d648a74a75ba047ccd1ff18a5455c474",
     "packages": [
         {
             "name": "gebruederheitz/simple-singleton",

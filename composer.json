@@ -22,7 +22,7 @@
     "require": {
         "php": ">=8.2",
         "symfony/yaml": "^v7.4.14",
-        "gebruederheitz/simple-singleton": "^1.0"
+        "gebruederheitz/simple-singleton": "^1.0 || ^2.0"
     },
     "scripts": {
         "lint": "phpstan --memory-limit=2G analyse -c .phpstan.neon",
